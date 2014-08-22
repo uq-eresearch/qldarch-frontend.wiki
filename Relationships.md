@@ -1,4 +1,4 @@
-Here are the list of Relationships: 
+Relationships available in QLDArch:
 
 * Attended
 * Authored
